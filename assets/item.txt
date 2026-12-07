@@ -1,1 +1,6 @@
 item
+https://github.com/cnFuwa/Farm.git
+
+https://garden.primeessence.cn/
+
+https://garden.primeessence.cn/assets/item.txt
