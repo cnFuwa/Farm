@@ -1,0 +1,200 @@
+:root {
+    --text-primary:    #1f1f1f;
+    --text-title:      #111111;
+    --text-secondary:  #333333;
+    --bg-eye-care:     #C7EDCC;
+
+    --text-primary-dark:    #e5e5e5;
+    --text-title-dark:      #eeeeee;
+    --text-secondary-dark:  #b2b2b2;
+    --bg-dark:              #121212;
+
+    /* 红 */
+    --red:            #ff0000;
+    --red-china:      #de2910;
+    --red-dark:       #8b0000;
+    --red-vermilion:  #ff4c00;
+    --red-rouge:      #9b1b30;
+    --red-brick:      #b22222;
+
+    /* 蓝 */
+    --blue:           #0000ff;
+    --blue-china:     #2e5c8a;
+    --blue-cloisonne: #4b5cc4;
+    --blue-indigo:    #1b3f8b;
+    --blue-navy:      #1a2a4f;
+    --blue-sky:       #87ceeb;
+    --blue-lake:      #3a8fb7;
+    --blue-dark:      #1F3A5F;
+
+    /* 橙 */
+    --orange:         #ff8c00;
+    --orange-vivid:   #ff7f00;
+    --orange-warm:    #ffa500;
+    --orange-dark:    #d2691e;
+    --orange-coral:   #ff6f4d;
+
+    /* 粉 */
+    --pink:           #ffb6c1;
+    --pink-light:     #ffc0cb;
+    --pink-rose:      #ff69b4;
+    --pink-peach:     #ffd1dc;
+    --pink-dark:      #c71585;
+
+    /* 紫 */
+    --purple:         #800080;
+    --purple-light:   #9370db;
+    --purple-dark:    #4b0082;
+    --purple-lavender:#b57edc;
+    --purple-blue:    #6a5acd;
+
+    /* 绿 */
+    --green:          #008000;
+    --green-bamboo:   #789262;
+    --green-emerald:  #009b77;
+    --green-ink:      #2e5e3a;
+    --green-grass:    #4caf50;
+    --green-dark:     #1b5e20;
+
+    /* 青 */
+    --cyan:           #00ffff;
+    --cyan-blue:      #00ced1;
+    --cyan-peacock:   #00695c;
+    --cyan-dark:      #004d40;
+}
+
+.red         { color: var(--red); }
+.red-cn      { color: var(--red-china); }
+.red-dark    { color: var(--red-dark); }
+.red-vermilion { color: var(--red-vermilion); }
+.red-rouge   { color: var(--red-rouge); }
+.red-brick   { color: var(--red-brick); }
+
+.blue        { color: var(--blue); }
+.blue-cn     { color: var(--blue-china); }
+.blue-cloisonne { color: var(--blue-cloisonne); }
+.blue-indigo { color: var(--blue-indigo); }
+.blue-navy   { color: var(--blue-navy); }
+.blue-sky    { color: var(--blue-sky); }
+.blue-lake   { color: var(--blue-lake); }
+.blue-dark   { color: var(--blue-dark); }
+
+.orange      { color: var(--orange); }
+.orange-vivid { color: var(--orange-vivid); }
+.orange-warm { color: var(--orange-warm); }
+.orange-dark { color: var(--orange-dark); }
+.orange-coral { color: var(--orange-coral); }
+
+.pink        { color: var(--pink); }
+.pink-light  { color: var(--pink-light); }
+.pink-rose   { color: var(--pink-rose); }
+.pink-peach  { color: var(--pink-peach); }
+.pink-dark   { color: var(--pink-dark); }
+
+.purple      { color: var(--purple); }
+.purple-light{ color: var(--purple-light); }
+.purple-dark { color: var(--purple-dark); }
+.purple-lavender { color: var(--purple-lavender); }
+.purple-blue { color: var(--purple-blue); }
+
+.green       { color: var(--green); }
+.green-bamboo{ color: var(--green-bamboo); }
+.green-emerald { color: var(--green-emerald); }
+.green-ink   { color: var(--green-ink); }
+.green-grass { color: var(--green-grass); }
+.green-dark  { color: var(--green-dark); }
+
+.cyan        { color: var(--cyan); }
+.cyan-blue   { color: var(--cyan-blue); }
+.cyan-peacock{ color: var(--cyan-peacock); }
+.cyan-dark   { color: var(--cyan-dark); }
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: normal;
+    color: var(--text-primary);
+    background-color: var(--bg-eye-care);
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+    margin: 0;
+    padding: 0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+div,
+tr,
+td,
+p,
+ol,
+ul,
+li {
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+    padding: 0;
+    color: var(--text-title);
+}
+
+h1{
+    font-size: 32px;
+    line-height: 48px;
+}
+
+h2{
+    font-size: 24px;
+    line-height: 36px;
+}
+
+h3{
+    font-size: 18px;
+    line-height: 32px;
+}
+
+h4{
+    font-size: 16px;
+    line-height: 32px;
+}
+
+h5{
+    font-size: 14px;
+    line-height: 28px;
+}
+
+h6{
+    font-size: 12px;
+    line-height: 24px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+    color: var(--text-primary);
+}
+
+.text-secondary{
+     color: var(--text-secondary);
+}
