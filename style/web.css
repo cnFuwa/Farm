@@ -202,6 +202,33 @@ a:active {
     color: var(--text-primary);
 }
 
+.clear{
+    clear: both;
+}
+.text-primary{
+     color: var(--text-primary);
+}
+.text-title{
+     color: var(--text-title);
+}
 .text-secondary{
      color: var(--text-secondary);
+}
+
+ul.nav > li{
+    float: left;
+}
+ul.nav > li > a{
+    padding-left: 16px;
+    padding-right: 16px;
+    color: var(--text-title);
+    font-weight: bold;
+}
+
+ul.link > li{
+    float: left;
+}
+ul.link > li > a{
+    padding-left: 24px;
+    padding-right: 24px;
 }
