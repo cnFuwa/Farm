@@ -146,6 +146,10 @@ li {
     padding: 0;
 }
 
+li{
+    list-style: none;
+}
+
 h1,
 h2,
 h3,
