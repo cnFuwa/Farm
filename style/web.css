@@ -195,11 +195,17 @@ a {
     text-decoration: none;
 }
 
-a:link,
-a:visited,
+a:link {
+    color: var(--blue);
+}
+
+a:visited {
+    color: var(--red-brick);
+}
+
 a:hover,
 a:active {
-    color: var(--text-primary);
+    color: var(--red-vermilion);
 }
 
 .clear{
